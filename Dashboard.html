@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinical Analytics and Healthcare Management Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body class="mode-adult">
+
+  <header class="dashboard-header">
+    <div class="header-title">
+      <h1 id="main-title">🏥 Clinical Operations and Healthcare Analytics Dashboard</h1>
+      <p class="subtitle" id="main-subtitle">Executive Decision Support System for Hospital Resource Allocation</p>
+    </div>
+    
+    <div class="controls-container">
+      <div class="control-group">
+        <label for="deptFilter" id="dept-label">Filter Medical Condition:</label>
+        <select id="deptFilter">
+          <option value="All">All Conditions</option>
+          <option value="Cancer">Cancer</option>
+          <option value="Obesity">Obesity</option>
+          <option value="Diabetes">Diabetes</option>
+          <option value="Asthma">Asthma</option>
+          <option value="Hypertension">Hypertension</option>
+          <option value="Arthritis">Arthritis</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label for="userGroup" id="user-label">Select User View Mode:</label>
+        <select id="userGroup">
+          <option value="adult">Adult View</option>
+          <option value="child">Child View</option>
+          <option value="elderly">Elderly View</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard-grid">
+
+    <section class="kpi-row" id="kpi-cards"></section>
+
+    <div class="charts-row">
+      <section class="chart-card" id="heatmap-card">
+        <h2 id="heatmap-title">Patient Admission Volume Heat Map</h2>
+        <p class="chart-desc" id="heatmap-desc">Distribution of patient admissions categorized by medical condition and insurance provider.</p>
+        <div id="heatmap-container" class="svg-container"></div>
+      </section>
+
+      <section class="chart-card" id="scatter-card">
+        <h2 id="scatter-title">Interactive Patient Demographic Scatter Analysis</h2>
+        <p class="chart-desc" id="scatter-desc">Distribution of patient age versus billing amount with interactive click-and-drag pan and scroll zoom features.</p>
+        <div id="scatter-container" class="svg-container"></div>
+      </section>
+    </div>
+
+    <div class="charts-row-3">
+      <section class="chart-card" id="admission-card">
+        <h2 id="admission-title">Inpatient Admission Type Distribution</h2>
+        <p class="chart-desc" id="admission-desc">Proportion of elective, emergency, and urgent hospital admissions.</p>
+        <div id="admission-bar-container" class="svg-container"></div>
+      </section>
+
+      <section class="chart-card" id="test-card">
+        <h2 id="test-title">Diagnostic Test Results Distribution</h2>
+        <p class="chart-desc" id="test-desc">Percentage breakdown of laboratory test outcomes across patients.</p>
+        <div id="test-donut-container" class="svg-container"></div>
+      </section>
+
+      <section class="chart-card" id="billing-card">
+        <h2 id="billing-title">Average Billing Amount by Condition</h2>
+        <p class="chart-desc" id="billing-desc">Financial comparison of mean medical treatment billing per diagnosis.</p>
+        <div id="billing-bar-container" class="svg-container"></div>
+      </section>
+    </div>
+
+    <section class="chart-card timeline-card" id="timeline-card">
+      <h2 id="timeline-title">Project Implementation Lifecycle</h2>
+      <p class="chart-desc" id="timeline-desc">Chronological progress of project development milestones from initiation through deployment.</p>
+      <div id="timeline-container" class="svg-container"></div>
+    </section>
+
+    <section class="insights-card" id="insights-card">
+      <h2 id="insights-title">Operational Insights and Strategic Recommendations</h2>
+      <div class="insights-grid" id="insights-grid">
+        <div class="insight-box" id="insight-box-1">
+          <h3 id="insight-h3-1">Length of Stay Optimization</h3>
+          <p id="insight-p-1">Patients diagnosed with chronic conditions maintain an average length of stay exceeding 15 days. Early discharge planning and outpatient recovery monitoring can improve inpatient capacity.</p>
+        </div>
+        <div class="insight-box" id="insight-box-2">
+          <h3 id="insight-h3-2">Financial and Resource Allocation</h3>
+          <p id="insight-p-2">Emergency admissions generate high billing variance. Streamlining triage protocols and resource allocation in critical care units reduces operational overhead.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="tooltip" class="d3-tooltip"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
