@@ -4,6 +4,10 @@
 
 The dashboard turns a large dataset into charts that are easy to explore. When you select a medical condition, most of the charts update to show the related records.
 
+## Screenshot
+
+![The dashboard in Adult view](docs/screenshots/dashboard.png)
+
 ## Main features
 
 - Total admissions, average length of stay, average bill and percentage of emergency cases
