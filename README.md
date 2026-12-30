@@ -36,7 +36,7 @@ Then open http://localhost:8000 in your browser. Please use the local server, be
 
 ## Project structure
 
-| To change | Go to |
+| Section | File Location |
 | --- | --- |
 | Page layout and headings | `index.html` |
 | Colours, sizes and the three views | `css/style.css` |
