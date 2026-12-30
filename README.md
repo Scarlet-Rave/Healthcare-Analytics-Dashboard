@@ -2,6 +2,10 @@
 
 **An interactive dashboard that presents 55,500 hospital admission records in clear charts.**
 
+### [Open the live website](https://scarlet-rave.github.io/Healthcare-Analytics-Dashboard/)
+
+No installation or account is required.
+
 The dashboard turns a large dataset into charts that are easy to explore. When you select a medical condition, most of the charts update to show the related records.
 
 ## Screenshot

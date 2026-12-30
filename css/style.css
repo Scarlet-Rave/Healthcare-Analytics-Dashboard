@@ -301,3 +301,55 @@ body.mode-elderly .insight-box h3 {
   color: #ffff00 !important;
   font-size: 20px !important;
 }
+
+/* Tablets and phones */
+@media (max-width: 1000px) {
+  .charts-row,
+  .charts-row-3 {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .chart-card {
+    min-width: 0;
+  }
+
+  /* Charts wider than the screen can be scrolled from their left edge. */
+  .svg-container {
+    justify-content: flex-start;
+  }
+
+  .svg-container svg {
+    flex-shrink: 0;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 700px) {
+  body {
+    padding: 12px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+
+  .dashboard-header h1 {
+    font-size: 22px !important;
+    line-height: 1.25;
+  }
+
+  .controls-container {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  select {
+    width: 100%;
+  }
+
+  .insights-grid {
+    grid-template-columns: 1fr;
+  }
+}
